@@ -40,7 +40,7 @@
       "roc_auc": 0.896,
       "cv_roc_auc_mean": 0.8438,
       "cv_roc_auc_std": 0.0208,
-      "train_time_ms": 6.12
+      "train_time_ms": 7.51
     },
     "dt_model": {
       "display_name": "Decision Tree",
@@ -51,7 +51,7 @@
       "roc_auc": 0.8723,
       "cv_roc_auc_mean": 0.8387,
       "cv_roc_auc_std": 0.028,
-      "train_time_ms": 2.21
+      "train_time_ms": 2.8
     },
     "svm_model": {
       "display_name": "SVM (RBF) [Бонус]",
@@ -62,7 +62,7 @@
       "roc_auc": 0.8926,
       "cv_roc_auc_mean": 0.8369,
       "cv_roc_auc_std": 0.0186,
-      "train_time_ms": 59.46
+      "train_time_ms": 66.69
     },
     "mlp_model": {
       "display_name": "MLP (32, 16) [Бонус]",
@@ -73,7 +73,7 @@
       "roc_auc": 0.8837,
       "cv_roc_auc_mean": 0.8339,
       "cv_roc_auc_std": 0.015,
-      "train_time_ms": 1052.35
+      "train_time_ms": 1150.05
     },
     "hgb_model": {
       "display_name": "HistGradientBoosting [Бонус]",
@@ -84,7 +84,7 @@
       "roc_auc": 0.8865,
       "cv_roc_auc_mean": 0.8539,
       "cv_roc_auc_std": 0.0141,
-      "train_time_ms": 90.01
+      "train_time_ms": 133.41
     }
   }
 }
