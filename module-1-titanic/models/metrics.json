@@ -1,0 +1,90 @@
+{
+  "student": "Судник Дмитрий Игоревич",
+  "group": "АСОиУбз-23-2",
+  "instructor": "Спирин Игорь Сергеевич",
+  "trained_date": "15.12.26",
+  "repository": "https://github.com/Ar1zona89/ml-course-sudnik",
+  "dataset": "Titanic (Kaggle)",
+  "random_state": 404,
+  "train_shape": [
+    712,
+    12
+  ],
+  "test_shape": [
+    179,
+    12
+  ],
+  "best_model_roc_auc": "lr_model",
+  "best_model_f1_accuracy": "hgb_model",
+  "feature_cols": [
+    "Pclass",
+    "Sex_Encoded",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Family_Size",
+    "Is_Alone",
+    "Log_Fare",
+    "Age_Class",
+    "Embarked_Q",
+    "Embarked_S"
+  ],
+  "models": {
+    "lr_model": {
+      "display_name": "Logistic Regression",
+      "accuracy": 0.8101,
+      "precision": 0.7778,
+      "recall": 0.7101,
+      "f1_score": 0.7424,
+      "roc_auc": 0.896,
+      "cv_roc_auc_mean": 0.8438,
+      "cv_roc_auc_std": 0.0208,
+      "train_time_ms": 6.12
+    },
+    "dt_model": {
+      "display_name": "Decision Tree",
+      "accuracy": 0.8324,
+      "precision": 0.8305,
+      "recall": 0.7101,
+      "f1_score": 0.7656,
+      "roc_auc": 0.8723,
+      "cv_roc_auc_mean": 0.8387,
+      "cv_roc_auc_std": 0.028,
+      "train_time_ms": 2.21
+    },
+    "svm_model": {
+      "display_name": "SVM (RBF) [Бонус]",
+      "accuracy": 0.8492,
+      "precision": 0.8387,
+      "recall": 0.7536,
+      "f1_score": 0.7939,
+      "roc_auc": 0.8926,
+      "cv_roc_auc_mean": 0.8369,
+      "cv_roc_auc_std": 0.0186,
+      "train_time_ms": 59.46
+    },
+    "mlp_model": {
+      "display_name": "MLP (32, 16) [Бонус]",
+      "accuracy": 0.8436,
+      "precision": 0.8154,
+      "recall": 0.7681,
+      "f1_score": 0.791,
+      "roc_auc": 0.8837,
+      "cv_roc_auc_mean": 0.8339,
+      "cv_roc_auc_std": 0.015,
+      "train_time_ms": 1052.35
+    },
+    "hgb_model": {
+      "display_name": "HistGradientBoosting [Бонус]",
+      "accuracy": 0.8547,
+      "precision": 0.8525,
+      "recall": 0.7536,
+      "f1_score": 0.8,
+      "roc_auc": 0.8865,
+      "cv_roc_auc_mean": 0.8539,
+      "cv_roc_auc_std": 0.0141,
+      "train_time_ms": 90.01
+    }
+  }
+}
