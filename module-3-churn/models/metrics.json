@@ -1,0 +1,127 @@
+{
+  "module": "module-3-churn",
+  "student": "Судник Дмитрий Игоревич",
+  "group": "АСОиУбз-23-2",
+  "instructor": "Спирин Игорь Сергеевич",
+  "trained_date": "15.12.26",
+  "random_state": 2025,
+  "dataset_shape": [
+    7043,
+    21
+  ],
+  "n_features": 26,
+  "scale_pos_weight": 2.7686,
+  "best_model_name": "CatBoost (Optuna)",
+  "optuna": {
+    "n_trials": 30,
+    "base_cv_roc_auc": 0.8406,
+    "best_cv_roc_auc": 0.851,
+    "cv_delta": 0.0104,
+    "search_time_sec": 26.19,
+    "best_params": {
+      "iterations": 250,
+      "depth": 4,
+      "learning_rate": 0.055955,
+      "l2_leaf_reg": 14.372912,
+      "random_strength": 3.529936,
+      "subsample": 0.67109
+    }
+  },
+  "lift_summary": {
+    "top_10pct": {
+      "capture_pct": 27.8,
+      "lift": 2.78
+    },
+    "top_20pct": {
+      "capture_pct": 50.5,
+      "lift": 2.53
+    },
+    "top_30pct": {
+      "capture_pct": 67.6,
+      "lift": 2.25
+    }
+  },
+  "shap_top6": {
+    "Contract": 0.4972,
+    "OnlineSecurity": 0.2737,
+    "InternetService": 0.2447,
+    "TenureYears": 0.2309,
+    "MonthlyCharges": 0.2079,
+    "tenure": 0.1976
+  },
+  "worst_risk_client": {
+    "test_idx": 691,
+    "customerID": "9300-AGZNL",
+    "pred_prob": 0.9727,
+    "true_label": 1,
+    "top5_shap": {
+      "TenureYears": 0.452,
+      "TotalCharges": 0.3847,
+      "tenure": 0.3802,
+      "Contract": 0.3036,
+      "OnlineSecurity": 0.2507
+    }
+  },
+  "models": {
+    "Random Forest": {
+      "Accuracy": 0.7537,
+      "Precision": 0.5248,
+      "Recall": 0.7647,
+      "F1": 0.6224,
+      "ROC-AUC": 0.8405,
+      "PR-AUC": 0.6447,
+      "Brier": 0.1589,
+      "Время (с)": 0.3142
+    },
+    "XGBoost": {
+      "Accuracy": 0.7693,
+      "Precision": 0.5472,
+      "Recall": 0.7594,
+      "F1": 0.6361,
+      "ROC-AUC": 0.8345,
+      "PR-AUC": 0.6254,
+      "Brier": 0.1597,
+      "Время (с)": 0.2163
+    },
+    "LightGBM": {
+      "Accuracy": 0.7601,
+      "Precision": 0.5342,
+      "Recall": 0.7513,
+      "F1": 0.6244,
+      "ROC-AUC": 0.8353,
+      "PR-AUC": 0.6254,
+      "Brier": 0.1608,
+      "Время (с)": 0.1232
+    },
+    "CatBoost (base)": {
+      "Accuracy": 0.7644,
+      "Precision": 0.5415,
+      "Recall": 0.7326,
+      "F1": 0.6227,
+      "ROC-AUC": 0.8344,
+      "PR-AUC": 0.6336,
+      "Brier": 0.1575,
+      "Время (с)": 0.7662
+    },
+    "CatBoost (Optuna)": {
+      "Accuracy": 0.7566,
+      "Precision": 0.5272,
+      "Recall": 0.8021,
+      "F1": 0.6363,
+      "ROC-AUC": 0.8455,
+      "PR-AUC": 0.6477,
+      "Brier": 0.1608,
+      "Время (с)": 0.3546
+    },
+    "4-Ensemble Blend (bonus)": {
+      "Accuracy": 0.7594,
+      "Precision": 0.5322,
+      "Recall": 0.7727,
+      "F1": 0.6303,
+      "ROC-AUC": 0.8434,
+      "PR-AUC": 0.6439,
+      "Brier": 0.158,
+      "Время (с)": 0.7028
+    }
+  }
+}
