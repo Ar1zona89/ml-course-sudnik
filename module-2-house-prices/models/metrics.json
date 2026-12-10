@@ -1,0 +1,192 @@
+{
+  "module": "module-2-house-prices",
+  "student": "Судник Дмитрий Игоревич",
+  "group": "АСОиУбз-23-2",
+  "instructor": "Спирин Игорь Сергеевич",
+  "trained_date": "15.12.26",
+  "repository": "https://github.com/Ar1zona89/ml-course-sudnik",
+  "random_state": 888,
+  "train_rows_after_cleaning": 1458,
+  "train_split_rows": 1166,
+  "test_split_rows": 292,
+  "n_features": 218,
+  "engineered_features": [
+    "TotalSF",
+    "TotalBath",
+    "TotalPorch",
+    "HouseAge",
+    "RemodAge",
+    "HasPool",
+    "HasGarage",
+    "Has2ndFloor",
+    "HasFireplace",
+    "OverallQual_TotalSF",
+    "BasementFinRatio",
+    "AgeAtRemod",
+    "TotalFinishedSF",
+    "QualCondInteraction"
+  ],
+  "author_features": [
+    "BasementFinRatio",
+    "AgeAtRemod",
+    "TotalFinishedSF",
+    "QualCondInteraction"
+  ],
+  "best_model": "VotingRegressor (Robust Blend)",
+  "best_linear_model": "Lasso (L1)",
+  "best_hyperparameters": {
+    "ridge": {
+      "alpha": 300.0
+    },
+    "lasso": {
+      "alpha": 0.003
+    },
+    "elasticnet": {
+      "alpha": 0.01,
+      "l1_ratio": 0.2
+    },
+    "huber": {
+      "alpha": 150.0,
+      "epsilon": 1.75
+    },
+    "histgbr": {
+      "max_iter": 350,
+      "learning_rate": 0.04,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 15,
+      "l2_regularization": 2.0
+    },
+    "voting_weights": {
+      "ridge": 0.1,
+      "lasso": 0.25,
+      "enet": 0.2,
+      "huber": 0.2,
+      "hgb": 0.25
+    }
+  },
+  "lasso_feature_selection": {
+    "total_features": 218,
+    "zeroed_features": 121,
+    "active_features": 97
+  },
+  "test_metrics": [
+    {
+      "Модель": "VotingRegressor Blend (бонус)",
+      "CV_RMSE_log": 0.115,
+      "RMSE_log": 0.1085,
+      "MAE_log": 0.0758,
+      "R2_log": 0.9324,
+      "RMSE_USD": 18756.0,
+      "MAE_USD": 12959.0,
+      "R2_USD": 0.9509,
+      "MAPE_%": 7.76,
+      "Время_с": 2.452
+    },
+    {
+      "Модель": "Lasso (L1)",
+      "CV_RMSE_log": 0.117,
+      "RMSE_log": 0.1137,
+      "MAE_log": 0.0815,
+      "R2_log": 0.9257,
+      "RMSE_USD": 21175.0,
+      "MAE_USD": 14382.0,
+      "R2_USD": 0.9374,
+      "MAPE_%": 8.31,
+      "Время_с": 0.472
+    },
+    {
+      "Модель": "ElasticNet (L1+L2)",
+      "CV_RMSE_log": 0.1168,
+      "RMSE_log": 0.1142,
+      "MAE_log": 0.0815,
+      "R2_log": 0.9251,
+      "RMSE_USD": 21676.0,
+      "MAE_USD": 14439.0,
+      "R2_USD": 0.9344,
+      "MAPE_%": 8.3,
+      "Время_с": 0.662
+    },
+    {
+      "Модель": "HistGBR (бонус)",
+      "CV_RMSE_log": 0.1267,
+      "RMSE_log": 0.1143,
+      "MAE_log": 0.0795,
+      "R2_log": 0.925,
+      "RMSE_USD": 25079.0,
+      "MAE_USD": 14618.0,
+      "R2_USD": 0.9121,
+      "MAPE_%": 8.16,
+      "Время_с": 2.097
+    },
+    {
+      "Модель": "Ridge (L2)",
+      "CV_RMSE_log": 0.1187,
+      "RMSE_log": 0.1163,
+      "MAE_log": 0.0823,
+      "R2_log": 0.9223,
+      "RMSE_USD": 19890.0,
+      "MAE_USD": 14097.0,
+      "R2_USD": 0.9447,
+      "MAPE_%": 8.4,
+      "Время_с": 3.796
+    },
+    {
+      "Модель": "HuberRegressor (бонус)",
+      "CV_RMSE_log": 0.1222,
+      "RMSE_log": 0.1221,
+      "MAE_log": 0.0842,
+      "R2_log": 0.9144,
+      "RMSE_USD": 23645.0,
+      "MAE_USD": 15000.0,
+      "R2_USD": 0.9219,
+      "MAPE_%": 8.68,
+      "Время_с": 13.13
+    },
+    {
+      "Модель": "Linear Regression (OLS)",
+      "CV_RMSE_log": 0.1292,
+      "RMSE_log": 0.1243,
+      "MAE_log": 0.0857,
+      "R2_log": 0.9113,
+      "RMSE_USD": 22726.0,
+      "MAE_USD": 14960.0,
+      "R2_USD": 0.9279,
+      "MAPE_%": 8.63,
+      "Время_с": 0.042
+    }
+  ],
+  "quartile_ape_summary": [
+    {
+      "Ценовой сегмент": "Эконом",
+      "Диапазон цены (USD)": "35,311 – 129,975",
+      "Домов (n)": 73,
+      "Медианная APE (%)": 6.59,
+      "Средняя APE (%)": 11.14,
+      "P90 APE (%)": 28.47
+    },
+    {
+      "Ценовой сегмент": "Средний",
+      "Диапазон цены (USD)": "129,975 – 170,000",
+      "Домов (n)": 75,
+      "Медианная APE (%)": 4.66,
+      "Средняя APE (%)": 6.77,
+      "P90 APE (%)": 15.0
+    },
+    {
+      "Ценовой сегмент": "Выше среднего",
+      "Диапазон цены (USD)": "170,000 – 218,000",
+      "Домов (n)": 71,
+      "Медианная APE (%)": 4.65,
+      "Средняя APE (%)": 5.93,
+      "P90 APE (%)": 12.51
+    },
+    {
+      "Ценовой сегмент": "Премиум",
+      "Диапазон цены (USD)": "218,000 – 745,000",
+      "Домов (n)": 73,
+      "Медианная APE (%)": 5.61,
+      "Средняя APE (%)": 7.16,
+      "P90 APE (%)": 13.11
+    }
+  ]
+}
